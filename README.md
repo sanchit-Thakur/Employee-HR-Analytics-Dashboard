@@ -1,4 +1,4 @@
-#  Employee-HR-Analytics-Dashboard
+#  {Employee-HR-Analytics-Dashboard}
 <img width="1470" height="956" alt="Image" src="https://github.com/user-attachments/assets/5cd455b4-ba26-4ec3-a898-48980be0ae18" />
 <img width="1470" height="956" alt="Image" src="https://github.com/user-attachments/assets/a4e92ba1-9142-4f39-aa09-ee1c5df197c9" />
 <img width="1470" height="956" alt="Image" src="https://github.com/user-attachments/assets/5e4f8d5b-09ce-4c63-bd53-8a7e4771a0f4" />
